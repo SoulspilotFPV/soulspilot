@@ -170,3 +170,19 @@ body {
     filter: none !important;
   }
 }
+
+/* Viaggio della Home: i testi si accendono quando si vive un luogo e si spengono prima di ogni passaggio */
+.varco-cap {
+  opacity: 0;
+  transform: translateY(14px);
+  transition: opacity 0.55s var(--ease, ease), transform 0.55s var(--ease, ease);
+  pointer-events: none;
+}
+.varco-cap.top-1\/2 { transform: translateY(calc(-50% + 14px)); }
+.varco-cap[data-on="true"] { opacity: 1; transform: none; }
+.varco-cap.top-1\/2[data-on="true"] { transform: translateY(-50%); }
+.varco-cap[data-on="true"] a { pointer-events: auto; }
+@media (prefers-reduced-motion: reduce) {
+  .varco-cap { transition: opacity 0.3s; transform: none !important; }
+  .varco-cap.top-1\/2 { transform: translateY(-50%) !important; }
+}

@@ -1,6 +1,6 @@
 import Hero from "@/components/Hero";
 import ClientLogos from "@/components/ClientLogos";
-import Journey from "@/components/Journey";
+import Varco from "@/components/Varco";
 import LandingEnd from "@/components/LandingEnd";
 import FooterCurtain from "@/components/FooterCurtain";
 import { pageMeta } from "@/lib/meta";
@@ -37,7 +37,7 @@ export default function Home() {
       <main id="main">
         <Hero />
         <ClientLogos />
-        <Journey />
+        <Varco />
         <LandingEnd />
       </main>
       <FooterCurtain scene="quiete" />
